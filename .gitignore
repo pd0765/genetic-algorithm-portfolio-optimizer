@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Large data files — regenerate with realized_returns_*.py
+data/raw/dow_estimation_windows.csv
+data/raw/sp500_estimation_windows.csv
+
+# Session notes and screenshots
+notes/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

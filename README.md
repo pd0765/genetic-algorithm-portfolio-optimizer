@@ -24,7 +24,7 @@ A genetic algorithm navigates this space through directed evolutionary search: t
 
 Platforms such as **Axioma** (Qontigo), **Barra** (MSCI), **Bloomberg PORT**, and **FactSet Portfolio Analysis** handle cardinality-constrained optimization using commercial mixed-integer programming solvers (CPLEX, Gurobi) paired with proprietary multi-factor risk models. They produce provably optimal solutions in milliseconds.
 
-A single-user license for these platforms typically runs **$10,000–$20,000 per year**.
+A single-user license for these platforms typically runs **$10,000-$20,000 per year**.
 
 | | GA (this project) | SciPy (random draws) | CVXPY (ECOS_BB) | Commercial (Axioma / Barra) |
 |---|---|---|---|---|
@@ -119,7 +119,7 @@ At N = 30, GA ≈ SciPy on realized Sharpe. At N ≈ 500, GA consistently beats 
 |---|---|
 | Universes | Dow 30 (point-in-time), S&P 500 (point-in-time) |
 | Return frequency | Monthly |
-| Data range | February 2001 – April 2022 |
+| Data range | February 2001 - April 2022 |
 | Estimation window | 36 months (trailing) |
 | Covariance estimator | EWMA (λ = 0.97) |
 | Rebalancing cadence | Quarterly |
@@ -160,7 +160,7 @@ All results are on the **S&P 500 universe (N ≈ 500)**, where combinatorial sca
 
 **GA wins on realized Sharpe at every cardinality budget.** SciPy's overfit gap grows with K (2.137 → 2.446) as the search space expands and random draws become less effective. GA's overfit gap shrinks (2.134 → 1.404) - at K = 20, GA's gap is 43% smaller than SciPy's.
 
-**CVXPY's negative overfit gap** at K = 15 and K = 20 reflects a well-calibrated optimizer: it solves the minimum-variance problem exactly, consistently delivering more out-of-sample Sharpe than it predicted in-sample. It posts real realized performance (0.800–1.028) but optimizes the wrong objective, which is why GA beats it.
+**CVXPY's negative overfit gap** at K = 15 and K = 20 reflects a well-calibrated optimizer: it solves the minimum-variance problem exactly, consistently delivering more out-of-sample Sharpe than it predicted in-sample. It posts real realized performance (0.800-1.028) but optimizes the wrong objective, which is why GA beats it.
 
 ### Distribution Plots
 
